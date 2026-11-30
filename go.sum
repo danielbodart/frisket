@@ -1,7 +1,7 @@
 github.com/danielbodart/galley v0.42.31 h1:t8mHKxVxqZSM4WCnZR7N3GG46Mtgzj76sUGghDTVY4g=
 github.com/danielbodart/galley v0.42.31/go.mod h1:LG67o+3WXE7Kj9BQ0WclOtCq0Fbx46NP3pe6PqrLzs8=
-github.com/danielbodart/quoin v0.120.34 h1:T5MHbZQre/Hv4/5uxsg3THNyRMmY2EbjaDFegfL84bk=
-github.com/danielbodart/quoin v0.120.34/go.mod h1:DBkp5hF8zIwNQP8tOD2Uw9k4NcSmCLLEufdwmvdkgUU=
+github.com/danielbodart/quoin v0.124.38 h1:ebcfaWvdxkEPLD7DJqgbDfiXL++PPRkR5CvdO3xIGUA=
+github.com/danielbodart/quoin v0.124.38/go.mod h1:DBkp5hF8zIwNQP8tOD2Uw9k4NcSmCLLEufdwmvdkgUU=
 github.com/go-jose/go-jose/v4 v4.1.9 h1:pKfeQkig1NmgK4hJrZYXLEYURXfoJB61Larw0uIW4gY=
 github.com/go-jose/go-jose/v4 v4.1.9/go.mod h1:x4oUasVrzR7071A4TnHLGSPpNOm2a21K9Kf04k1rs08=
 github.com/vishvananda/netlink v1.3.1 h1:3AEMt62VKqz90r0tmNhog0r/PpWKmrEShJU0wJW6bV0=

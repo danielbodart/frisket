@@ -12,7 +12,7 @@
   # `checks` reads this input, so a consumer never fetches it. Pinned to a
   # release tag, a commit flong's CI passed, which scripts/pin.sh moves.
   inputs.flong = {
-    url = "github:danielbodart/flong/v0.168.134";
+    url = "github:danielbodart/flong/v0.170.136";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
@@ -23,7 +23,7 @@
   # input, so a consumer never fetches it. It is the release go.mod requires,
   # which the quoin-pin check holds it to and scripts/pin.sh sets in both.
   inputs.quoin = {
-    url = "github:danielbodart/quoin/v0.120.34";
+    url = "github:danielbodart/quoin/v0.124.38";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
