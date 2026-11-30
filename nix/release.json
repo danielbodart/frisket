@@ -1,0 +1,13 @@
+{
+  "version": "0.206.133",
+  "assets": {
+    "x86_64-linux": {
+      "url": "https://github.com/danielbodart/frisket/releases/download/v0.206.133/frisket-0.206.133-linux-amd64",
+      "hash": "sha256-/bawqgpfM5Ymu+qS3itaL/ASGxkQ8dChSGdEkBH3n/s="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/danielbodart/frisket/releases/download/v0.206.133/frisket-0.206.133-linux-arm64",
+      "hash": "sha256-NboajbcSuGc3ylA6qGU9FiJV3Qc3xQgNgKnllYPdu1k="
+    }
+  }
+}
