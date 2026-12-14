@@ -8,27 +8,27 @@
         "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
-        "lastModified": 1796007103,
-        "narHash": "sha256-IovFebmTA0ODfHqMJGHwTWV+Dv+kvIXje5ZGLtzqfvg=",
+        "lastModified": 1796611575,
+        "narHash": "sha256-bjtUhGXy3KSQDz2EEERvk8WGzp0f9fe5XWw1GlM9n7c=",
         "owner": "danielbodart",
         "repo": "flong",
-        "rev": "cbadc8901b0db6079739fa11d3f34c053e848965",
+        "rev": "83e657c18f1df94f4a09c1489b3414e1f33fca3b",
         "type": "github"
       },
       "original": {
         "owner": "danielbodart",
-        "ref": "v0.171.137",
+        "ref": "v0.172.138",
         "repo": "flong",
         "type": "github"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796497007,
-        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "lastModified": 1796961681,
+        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795911899,
-        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
@@ -61,16 +61,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796512094,
-        "narHash": "sha256-flVpOKEPznfUhN98f79dBdFRG8P1EbfXG3msPlYQvYw=",
+        "lastModified": 1796612311,
+        "narHash": "sha256-wxAOXriuFBaOrpr3yVFsRG/aMOaYYa1e89Luy9c1chE=",
         "owner": "danielbodart",
         "repo": "quoin",
-        "rev": "64b3441c7e14d2fa8f587103732693eb971a3f6f",
+        "rev": "cbb5facb097ffe9425188d915b8a9fd76e9f9820",
         "type": "github"
       },
       "original": {
         "owner": "danielbodart",
-        "ref": "v0.140.45",
+        "ref": "v0.141.46",
         "repo": "quoin",
         "type": "github"
       }
