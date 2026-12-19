@@ -1,10 +1,10 @@
 {
   description = "Credentials on the wire, never in the sandbox";
 
-  # nixos-26.05, the release nix-config builds every host from. The package
+  # nixos-unstable, which nix-config builds every host from. The package
   # needs little from it (a derivation that installs one file); the modules,
   # the dev shell and the checks need the rest.
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   # TEST-ONLY. frisket knows nothing about flong (PLAN.md decision 7); the
   # adapter is tested against a pinned flong because it is the layer where the

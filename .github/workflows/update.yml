@@ -1,6 +1,6 @@
 # The weekly update: every dependency of every kind moves, in one window
 # every danielbodart repo shares, Sunday 21:23 UTC. nix-config takes its own
-# at 23:23 on the same nixos-26.05. Its frisket is a release's binary, pinned
+# at 23:23 on the same nixos-unstable. Its frisket is a release's binary, pinned
 # by tag (flake.nix), so nothing here is built for it.
 #
 # What moves, in order: every flake input (nix flake update); my own repos

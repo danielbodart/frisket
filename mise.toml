@@ -2,7 +2,7 @@
 # a release's binaries are built by CI with this Go (scripts/build.sh), and
 # the flake's package is that release binary, not a build of its own
 # (flake.nix). Its major.minor is the one nixpkgs' go_1_27 has on
-# nixos-26.05, which flake.nix's dev shell offers to anyone without mise.
+# nixos-unstable, which flake.nix's dev shell offers to anyone without mise.
 # The weekly update moves the patch; a new minor moves by hand, with the
 # nixpkgs attribute.
 
