@@ -7,11 +7,11 @@ module github.com/danielbodart/frisket
 go 1.27.0
 
 require (
-	github.com/danielbodart/galley v0.44.32
-	github.com/danielbodart/quoin v0.141.46
+	github.com/danielbodart/galley v0.51.38
+	github.com/danielbodart/quoin v0.143.48
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/vishvananda/netlink v1.3.1
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
 	pgregory.net/rapid v1.3.0
