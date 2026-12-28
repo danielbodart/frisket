@@ -23,7 +23,7 @@
   # input, so a consumer never fetches it. It is the release go.mod requires,
   # which the quoin-pin check holds it to and scripts/pin.sh sets in both.
   inputs.quoin = {
-    url = "github:danielbodart/quoin/v0.143.48";
+    url = "github:danielbodart/quoin/v0.145.50";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 

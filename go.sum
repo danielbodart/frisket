@@ -1,7 +1,7 @@
-github.com/danielbodart/galley v0.51.38 h1:qr0BWcREE1k1UWAUfJEQatBAO9LRo0qVNqHUAfJKBo8=
-github.com/danielbodart/galley v0.51.38/go.mod h1:LG67o+3WXE7Kj9BQ0WclOtCq0Fbx46NP3pe6PqrLzs8=
-github.com/danielbodart/quoin v0.143.48 h1:U+OWgZhN7ATkkzuJKBssM2Y5MpbvqIoHle1/trWLH+k=
-github.com/danielbodart/quoin v0.143.48/go.mod h1:1mXRYNPvIqAeQQyok2E2BxeavAnEcBheAdyJivPP6AA=
+github.com/danielbodart/galley v0.52.39 h1:IJEOT929itmzZ958pRPN7VXW12MIg7tEKQXP5JLKfB8=
+github.com/danielbodart/galley v0.52.39/go.mod h1:LG67o+3WXE7Kj9BQ0WclOtCq0Fbx46NP3pe6PqrLzs8=
+github.com/danielbodart/quoin v0.145.50 h1:ddjXCZnAsnwJ5vGrdEE1Ujl7KCJKjaCYt8FQ3Cb/3Mo=
+github.com/danielbodart/quoin v0.145.50/go.mod h1:Lf27IgcXOzmFx5Q8qR43HB6/8/LG4usfpEz92vzOQXY=
 github.com/go-jose/go-jose/v4 v4.1.9 h1:pKfeQkig1NmgK4hJrZYXLEYURXfoJB61Larw0uIW4gY=
 github.com/go-jose/go-jose/v4 v4.1.9/go.mod h1:x4oUasVrzR7071A4TnHLGSPpNOm2a21K9Kf04k1rs08=
 github.com/vishvananda/netlink v1.3.1 h1:3AEMt62VKqz90r0tmNhog0r/PpWKmrEShJU0wJW6bV0=

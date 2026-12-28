@@ -23,11 +23,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "type": "github"
       },
       "original": {
@@ -44,16 +44,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797665375,
-        "narHash": "sha256-xeAOi55fcTTXwCIobazYioablLuvMY/jLp2O1+FRkuc=",
+        "lastModified": 1797813939,
+        "narHash": "sha256-SPX/tVyW4oXNbmei8DbaVraH3tTPgQ2LBbB+08/UTsI=",
         "owner": "danielbodart",
         "repo": "quoin",
-        "rev": "ede1f3585fe3b1fab499ff7cc2df96717c4151a8",
+        "rev": "89974286b57fdac500881fafcd8c471fb702c186",
         "type": "github"
       },
       "original": {
         "owner": "danielbodart",
-        "ref": "v0.143.48",
+        "ref": "v0.145.50",
         "repo": "quoin",
         "type": "github"
       }
